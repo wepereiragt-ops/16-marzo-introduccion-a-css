@@ -1,0 +1,112 @@
+/*<main>*/
+.contenedor{
+    margin: auto;
+    max-width: 100%;
+    display: grid;
+    grid-template-areas:
+        "encabezado encabezado"
+        "navegacion navegacion"
+        "menu contenido"
+        "pie pie";
+    grid-template-columns: 0.7fr 3.5fr;
+
+}
+/*<header>*/
+header{
+    grid-area: encabezado;
+    background-color: rgb(10, 0, 4);
+    height: 50px;
+}
+header h1 {
+    color: rgb(255, 255, 255);
+    padding: 5px;
+    margin: 0;
+    text-align: center;
+    font-family:sans-serif;
+    text-shadow: 1px 1px rgb(248, 0, 0), 0 0 25px rgba(12, 23, 230, 0.96), 0 0 1px;
+}
+
+/*<nav>*/
+nav{
+    grid-area: navegacion;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+nav ul{
+    list-style-type: none;
+    /*overflow: hidden;*/
+    margin: 0;
+    padding: 0;
+    background-color: #02167d;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav li a{
+    display: flex;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    align-items: center;
+    justify-items: center;
+}
+li a:hover {
+    background-color: rgb(22, 139, 241);
+}
+
+/*<main>*/
+main {
+    background-color: beige;
+    font-family:Arial, Helvetica, sans-serif;
+}
+p{
+    text-align: justify;
+}
+main h3{
+    text-align: center;
+}
+section{
+background-color: cornsilk;
+}
+section h2{
+    background-color: rgb(192, 240, 221);
+    text-align: center;
+    margin:auto;
+    padding-top: 20px;
+    height: 50px;
+}
+aside{
+    grid-area: menu;
+    margin: 3px;
+    background-color: rgba(164, 205, 160, 0.804);
+}
+aside img{
+    margin: 0;
+    width: 100%;
+    
+}
+aside ul {
+    list-style-type: none;
+    background-color: aquamarine;
+    padding: 0px;
+    margin: 0px;
+    width: 100%;
+}
+aside li{
+    list-style-type: none;
+    margin: 0px;
+    padding: 15px 10px;
+    font-size: medium;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: justify;
+    font-weight: 400;
+}
+
+footer{
+    grid-area: pie;
+}

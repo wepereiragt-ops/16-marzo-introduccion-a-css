@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css"> 
+    <title>Bordes CSS</title>
+</head>
+<body>
+    <header>
+        <h1>Bordes en CSS</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="estructura-css.html">Estructura</a></li>
+            <li><a href="colores-css.html">Colores</a></li>
+            <li><a href="bordes-css">Bordes</a></li>
+            <li><a href="sombras-css">Sombras</a></li>
+            <li><a href="fondos-y-opacidad">Fondos y Opacidad</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>¿Qué es un borde?</h2>
+            <p>Un borde es una línea que se coloca alrededor de un elemento (como una imagen, cuadro, tabla o página) para delimitarlo, resaltarlo o decorarlo.</p>
+            <article>
+                <h2>1. Tipos de bordes</h2>
+                <p>Los bordes pueden tener diferentes estilos o formas de línea. Algunos de los más comunes son:</p>
+                <p>
+                    <h3>Ejemplo</h3>
+                    <table>
+                        <tr>
+                            <td>Tipo de borde</td>
+                            <td>Descripción</td>
+                            <td>Borde</td>
+                        </tr>
+                        <tr>
+                            <td>Sólido (solid)</td>
+                            <td>Una línea continua</td>
+                            <td>Borde solido</td>
+                        </tr>
+                        <tr>
+                            <td>Punteado (dotted)</td>
+                            <td>Formado por puntos</td>
+                            <td>Borde punteado</td>
+                        </tr>
+                        <tr>
+                            <td>Discontinuo (dashed)</td>
+                            <td>Formado por pequeños guiones</td>
+                            <td>Borde discontinuo</td>
+                        </tr>
+                        <tr>
+                            <td>Doble (double)</td>
+                            <td>Dos líneas paralelas</td>
+                            <td>Borde con dos líneas</td>
+                        </tr>
+                        <tr>
+                            <td>Surco (groove)</td>
+                            <td>Parece un borde hundido</td>
+                            <td>Borde hundido</td>
+                        </tr>
+                        <tr>
+                            <td>Relieve (ridge)</td>
+                            <td>Parece un borde elevado</td>
+                            <td>Borde con relieve</td>
+                        </tr>
+                        <tr>
+                            <td>Insertado (inset)</td>
+                            <td>Da apariencia de estar hacia dentro</td>
+                            <td>Borde Inserdado</td>
+                        </tr>
+                        <tr>
+                            <td>Saliente</td>
+                            <td>Parece sobresalir</td>
+                            <td>Borde Saliente</td>
+                        </tr>
+                    </table>
+                </p>
+            </article>
+            <article>
+                <h2>2. Colores de Borde</h2>
+                <p>El borde puede tener diferentes colores para combinar con el diseño. Algunos ejemplos de colores de borde: 
+                    <ul>
+                        <li>Rojo</li>
+                        <li>Azul</li>
+                        <li>Verde</li>
+                        <li>Negro</li>
+                        <li>Gris</li>
+                        <li>Cualquier color en RGB, HEX o nombre de color</li>
+                    </ul>
+                </p>
+                <p>
+                    <h3>Ejemplo</h3>
+                    <table>
+                        <tr>
+                            <td>Declaración</td>
+                            <td>Color</td>
+                        </tr>
+                        <tr>
+                            <td>border-color: red;</td>
+                            <table>Borde Rojo</table>
+                        </tr>
+                        <tr>
+                            <td>border-color: #ff0000;</td>
+                            <td>Borde Azul</td>
+                        </tr>
+                    </table>
+                </p>
+            </article>
+            <article>
+                <h2>3. Grueso del borde</h2>
+                <p>El grosor indica qué tan ancha o delgada es la línea del borde.</p>
+                <p>Se puede definir de varias formas:<br>
+                <ul>
+                    <li>thin (delgado)</li>
+                    <li>medium (medio)</li>
+                    <li>thick (grueso)</li>
+                </ul>
+            </p>
+                <p>O con medidas específicas:<br>
+                <ul>
+                    <li>px (pixeles)</li>
+                    <li>em</li>
+                    <li>rem</li>
+                </ul></p>
+                <p>
+                    <h3>Ejemplo</h3>
+                    <table>
+                        <tr>
+                            <td>Declaración</td>
+                            <td>Grosor</td>
+                        </tr>
+                        <tr>
+                            <td>border: 2px solid blue;</td>
+                            <td>Borde 1</td>
+                        </tr>
+                        <tr>
+                            <td>border: 2px solid blue;</td>
+                            <td>Borde 2</td>
+                        </tr>
+                        <tr>
+                            <td>border: 2px solid blue;</td>
+                            <td>Borde 3</td>
+                        </tr>
+                    </table>
+                </p>
+            </article>
+            <article>
+                <h2>Bordes Redondeados</h2>
+                <p>Los bordes redondeados permiten que las esquinas no sean cuadradas sino curvas</p>
+                <p>Se utilizan con la propiedad:<br></p>
+                <p>border-radius</p>
+                <p>
+                    <h3>Ejemplo</h3>
+                    <p>border-radius: 10px;</p>
+                    <p>También se pueden redondear esquinas específicas:</p>
+                    <p>border-top-left-radius<br>
+                       border-top-right-radius<br>
+                       border-bottom-left-radius<br>
+                       border-bottom-right-radius</p>
+                </p>
+            </article>
+
+        </section>
+        <aside>
+            <img src="imagenes/image.png" alt="">
+        </aside>
+    </main>
+    <footer>
+        <table>
+            <tr>
+                <td>Creado Por:</td>
+                <td>William Eduardo Pereira Rosales</td>
+                <td>Carnet: </td>
+                <td>2018-064736</td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

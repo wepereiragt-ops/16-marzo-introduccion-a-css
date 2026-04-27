@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css"> 
+    <title>Estructura</title>
+</head>
+<body>
+    <header>
+        <h1>Estructura de CSS</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="estructura-css.html">Estructura</a></li>
+            <li><a href="colores-css.html">Colores</a></li>
+            <li><a href="bordes-css">Bordes</a></li>
+            <li><a href="sombras-css">Sombras</a></li>
+            <li><a href="fondos-y-opacidad">Fondos y Opacidad</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Selectores</h2>
+            <p> los selectores se utilizan para delimitar los elementos HTML de nuestra página web a los que queremos aplicar estilo. Hay una amplia variedad de selectores CSS, lo que permite una gran precisión a la hora de seleccionar elementos a los que aplicar estilo.</p>
+                <article>
+                    <h3>¿Qué es un selector?</h3>
+                    <p>Un selector CSS es la primera parte de una regla CSS. Es un patrón de elementos y otros términos que indican al navegador qué elementos HTML se seleccionan para aplicarles una regla que incluye los valores de las propiedades CSS. El elemento o los elementos seleccionados por el selector se denominan sujeto del selector.</p>
+                </article>
+                <article>
+                    <h3>¿Qué es una propiedad?</h3>
+                    <p>na propiedad es una característica que usas para definir cómo se verá un elemento de una página web.</p>
+                    <p>En otras palabras, una propiedad le dice al navegador qué aspecto o comportamiento visual tendrá algo.</p>
+                    <p>
+                        <h4>Estructura básica en CSS</h4>
+                        <p>Una regla de CSS normalmente se escribe así:<br></p>
+                        <p>selector {
+                            propiedad: valor;
+                        }<br>
+                        <ul>
+                            <li>selector: el elemento HTML que quieres modificar</li>
+                            <li>propiedad: Lo que quieres cambiar</li>
+                            <li>valor: cómo quieres que se vea</li>
+                        </ul>
+                        </p>
+                    </p>
+                    <p>
+                        <h3>Ejemplo 1</h3>
+                        <p>color es una propiedad (cambia el color del texto) blue es el valor font-size también es una propiedad (cambia el tamaño del texto) 18px es su valor</p>
+                    </p>
+                    <p>
+                        <h3>Ejemplo 2</h3>
+                        <p>color → color del texto
+                        background-color → color de fondo
+                        font-size → tamaño del texto
+                        margin → espacio exterior del elemento
+                        padding → espacio interior del elemento
+                        border → borde del elemento</p>
+                    </p>
+                    <p>
+                        <h3>Ejemplo 3</h3>
+                    </p>
+                </article>
+                <article>
+                    <h3>¿Qué es un valor en CSS?</h3>
+                    <p>un valor es lo que le asignas a una propiedad para definir exactamente cómo se verá o comportará un elemento.<br>
+                    Es decir:
+                        <ul>
+                            <li>Propiedad: Que se quiere cambiar</li>
+                            <li>Valor: Cómo se quiere que sea ese cambio</li>
+                        </ul>
+                    </p>
+                    <p>
+                        <h3>Ejemplo 1</h3>
+                        <p>p {
+                            color: red;
+                        }</p>
+                    </p>
+                    <p>
+                        <h3>Ejemplo 2</h3>
+                    </p>
+                    <p>
+                        <h3>Ejemplo 3</h3>
+                    </p>
+                </article>
+
+        </section>
+        <section>
+            <h2>¿Qué es el modelo de cajas en CSS?</h2>
+            <p>El modelo de cajas CSS completo se aplica a cajas que presentan comportamiento en bloque; las cajas con comportamiento en línea solo usan una parte del comportamiento definido en el modelo de cajas. El modelo define cómo funcionan juntas las diferentes partes de una caja (margen, borde, relleno y contenido) para crear una caja que puedas ver en tu página. Para complicarlo un poco más, hay un modelo de cajas estándar y un modelo de cajas alternativo.</p>
+            <p>
+                <img src="imagenes/atributos-modelo-caja.png" alt="">
+            </p>
+            <article>
+                <h3>Borde</h3>
+                <p>El borde de la caja (o border box): El borde de la caja envuelve el contenido y el de relleno. Es posible controlar su tamaño y estilo utilizando la propiedad border y otras propiedades relacionadas.</p>
+                <h3>Relleno</h3>
+                <p>El relleno de la caja (o padding box): El relleno es espacio en blanco alrededor del contenido; es posible controlar su tamaño usando la propiedad padding y otras propiedades relacionadas.</p>
+                <h3>Contenido</h3>
+                <p>El contenido de la caja (o content box): El área donde se muestra el contenido, cuyo tamaño puede cambiarse utilizando propiedades como width y height.</p>
+                <h3>Margen</h3>
+                <p>El margen de la caja (o margin box): El margen es la capa más externa. Envuelve el contenido, el relleno y el borde como espacio en blanco entre la caja y otros elementos. Es posible controlar su tamaño usando la propiedad margin y otras propiedades relacionadas.</p>
+
+            </article>
+            <p>Como veremos, cada una de estas partes del modelo de cajas de CSS se puede alterar, cambiando sus dimensiones, colores, etc. Así pues, cada elemento HTML tendrá su propio borde, margen, relleno y contenido.</p>
+
+        </section>
+        <section>
+            <h2>Elementos de línea</h2>
+            <p>Los elementos HTML en línea mantienen el contenido dentro de la misma línea y ocupan solo el ancho necesario. A diferencia de los elementos de bloque , no fuerzan un salto de línea antes y después, lo que permite que el contenido fluya naturalmente dentro de un párrafo u otras estructuras de texto.</p>
+            <article>
+                <h3>Ejemplo 1</h3>
+            </article>
+        <section>
+            <h2>Elementos de bloque</h2>
+            <p>Los elementos, en HTML (lenguaje de marcas de hipertexto - Hypertext Markup Language) usualmente son elementos "en bloque" o elementos "en línea". Un elemento en bloque ocupa todo el espacio de su elemento padre (contenedor), creando así un "bloque". Este artículo ayuda a explicar lo que esto significa.</p>
+            <article>
+                <h3>Ejemplo 2</h3>
+            </article>
+        </section>
+        <aside>
+            <img src="imagenes/image.png" alt="">
+        </aside>
+    </main>
+    <footer>
+        <table>
+            <tr>
+                <td>Creado Por:</td>
+                <td>William Eduardo Pereira Rosales</td>
+                <td>Carnet: </td>
+                <td>2018-064736</td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

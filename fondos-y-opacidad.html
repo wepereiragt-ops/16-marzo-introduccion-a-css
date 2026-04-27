@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css"> 
+    <title>Fondos y Opacidad CSS</title>
+</head>
+<body>
+    <header>
+        <h1>Fondos y Opacidad en CSS</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="estructura-css.html">Estructura</a></li>
+            <li><a href="colores-css.html">Colores</a></li>
+            <li><a href="bordes-css">Bordes</a></li>
+            <li><a href="sombras-css">Sombras</a></li>
+            <li><a href="fondos-y-opacidad">Fondos y Opacidad</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Fondos CSS</h2>
+            <p>Los fondos CSS definen los colores e imágenes de fondo de los elementos HTML . Permiten usar diferentes colores, degradados o imágenes detrás del contenido. En este capítulo, aprenderemos sobre diversas propiedades de fondo CSS, incluyendo cómo configurar colores de fondo, aplicar imágenes, ajustar su tamaño y posición, controlar la repetición y más.</p>
+            <article>
+                <h3>Propiedad abreviada de fondo CSS</h3>
+                <p>La propiedad abreviada de fondo le permite especificar todas las propiedades de fondo en una sola declaración.</p>
+                <p>El orden correcto de propiedades al utilizar la propiedad abreviada de fondo es el siguiente:<br></p>
+                <p>
+                    <ul>
+                        <li>background-color</li>
+                        <li>background-image</li>
+                        <li>background-position</li>
+                        <li>background-size (debe usarse con /)</li>
+                        <li>background-repeat</li>
+                        <li>background-origin</li>
+                    </ul>
+                </p>
+            </article>
+            <article>
+                <h3>Propiedad background-color</h3>
+                <p>La propiedad background es un atajo para definir los valores individuales del fondo en una única regla CSS. Se puede usar background para definir los valores de una o de todas las propiedades siguientes: background-attachment, color, image, position, repeat.<br>
+                    <ul>
+                        <li>Valor inicial: ver propiedades individuales</li>
+                        <li>Se aplica a: todos los elementos</li>
+                        <li>Herencia: no</li>
+                        <li>Porcentajes: permitido en posición</li>
+                        <li>Medio: visual</li>
+                        <li>Vlor calculada: ver propiedades individuales</li>
+                    </ul>
+                </p>
+                <h3>Ejemplo 1</h3>
+                <h3>Ejemplo 2</h3>
+                <h3>Ejemplo 3</h3>
+            </article>
+            <article>
+                <h3>Propiedad background-image</h3>
+                <p>La propiedad background-image de CSS permite configurar una o más imágenes de fondo para un elemento. La URL de la imagen se puede especificar y combinar con otras propiedades del fondo para que sea visualmente atractivo.</p>
+                <p>
+                    <h4>Valores de la propiedad</h4>
+                    <table>
+                        <tr>
+                            <td>Valor</td>
+                            <td>Descripción</td>
+                        </tr>
+                        <tr>
+                            <td>URL</td>
+                            <td>Esto especifica la URL de la imagen requerida. Para varias imágenes, se deben proporcionar URL separadas por comas.</td>
+                        </tr>
+                        <tr>
+                            <td>no</td>
+                            <td>Esto especifica que no se debe mostrar ninguna imagen. Valor predeterminado.</td>
+                        </tr>
+                        <tr>
+                            <td>gradiente lineal()</td>
+                            <td>Esto establece la imagen de fondo con degradado lineal que se define con al menos 2 colores desde arriba hasta abajo.</td>
+                        </tr>
+                        <tr>
+                            <td>gradiente radial()</td>
+                            <td>Esto establece la imagen de fondo con degradado radial que se define con al menos 2 colores desde el centro hasta el borde.</td>
+                        </tr>
+                        <tr>
+                            <td>inicial</td>
+                            <td>Esto establece la propiedad a su valor inicial.</td>
+                        </tr>
+                        <tr>
+                            <td>heredar</td>
+                            <td>Esto hereda la propiedad del elemento padre.</td>
+                        </tr>
+                    </table>
+                </p>
+                <p>
+                    <h3>Ejemplo 1</h3>
+                </p>
+                <p>
+                    <h3>Ejemplo 2</h3>
+                </p>
+                <p>
+                    <h3>Ejemplo 3</h3>
+                </p>
+            </article>
+            <article>
+                <h2>Propiedad background-repeat</h2>
+                <p>La propiedad CSS background-repeat controla la repetición de imágenes sobre un fondo. La imagen puede repetirse horizontal y verticalmente, o no repetirse.</p>
+                <p>
+                    <h3>Valores de la propiedad</h3>
+                    <table>
+                        <tr>
+                            <td>repetir</td>
+                            <td>Imagen de fondo repetida horizontal y verticalmente. Valor predeterminado.</td>
+                        </tr>
+                        <tr>
+                            <td>repetir-x</td>
+                            <td>Imagen de fondo repetida horizontalmente.</td>
+                        </tr>
+                        <tr>
+                            <td>repetir-y</td>
+                            <td>Imagen de fondo repetida verticalmente.</td>
+                        </tr>
+                        <tr>
+                            <td>no repetir</td>
+                            <td>La imagen de fondo no se repite.</td>
+                        </tr>
+                        <tr>
+                            <td>espacio</td>
+                            <td>La imagen se repite tanto como sea posible sin recortarla. La primera y la última imagen se fijan a ambos lados del elemento, y el espacio en blanco se distribuye uniformemente entre ellas.</td>
+                        </tr>
+                        <tr>
+                            <td>redondo</td>
+                            <td>Imagen de fondo repetida y presionada o estirada para llenar espacios.</td>
+                        </tr>
+                        <tr>
+                            <td>inicial</td>
+                            <td>Esto establece la propiedad a su valor inicial.</td>
+                        </tr>
+                        <tr>
+                            <td>heredar</td>
+                            <td>Esto hereda la propiedad del elemento padre.</td>
+                        </tr>
+                    </table>
+                </p>
+                <p>
+                    <h3>EJemplo 1</h3>
+                    <h3>EJemplo 2</h3>
+                    <h3>EJemplo 3</h3>
+                </p>
+            </article>
+            <article>
+                <h2>Propiedad backgroud-attachment</h2>
+                <p>La propiedad CSS background-attachment determina si la posición de una imagen sobre un fondo es fija dentro de la ventana gráfica o se desplaza dentro de su contenedor.</p>
+                <p>
+                    <h3>Valores de la propiedad</h3>
+                    <table>
+                        <tr>
+                            <td>Valor</td>
+                            <td>Descripción</td>
+                        </tr>
+                        <tr>
+                            <td>fijado</td>
+                            <td>Esto especifica que la imagen de fondo no se desplazará con la página.</td>
+                        </tr>
+                        <tr>
+                            <td>local</td>
+                            <td>Esto especifica que la imagen de fondo se desplazará con el contenido del elemento.</td>
+                        </tr>
+                        <tr>
+                            <td>voluta</td>
+                            <td>Esto especifica que la imagen de fondo se desplazará con la página. Valor predeterminado.</td>
+                        </tr>
+                        <tr>
+                            <td>inicial</td>
+                            <td>	Esto establece la propiedad a su valor inicial.</td>
+                        </tr>
+                        <tr>
+                            <td>heredar</td>
+                            <td>Esto hereda la propiedad del elemento padre.</td>
+                        </tr>
+                    </table>
+                </p>
+                <p>
+                    <h3>Ejemplo 1</h3>
+                </p>
+                <p>
+                    <h3>Ejemplo 2</h3>
+                </p>
+                <p>
+                    <h3>Ejemplo 3</h3>
+                </p>
+            </article>
+            <article>
+                <h2>Propiedad background-position</h2>
+                <p>La propiedad CSS background-position establece la posición inicial de la imagen de fondo del elemento. La posición de la imagen es relativa al valor establecido por la propiedad background-origin .</p>
+                <p>
+                    <h3>Valores de la propiedad</h3>
+                    <p>
+                        <table>
+                            <tr>
+                                <td>Valor</td>
+                                <td>Descripción</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <ul>
+                                        <li>left top</li>
+                                        <li>left center</li>
+                                        <li>left bottom</li>
+                                        <li>right top</li>
+                                        <li>right center</li>
+                                        <li>right bottom</li>
+                                        <li>center top</li>
+                                        <li>center center</li>
+                                        <li>center bottom</li>
+                                    </ul>
+                                </td>
+                                <td>Especifica la posición de la imagen. Si se especifica una sola palabra clave, el otro valor se centra.</td>
+                            </tr>
+                            <tr>
+                                <td>x% y%</td>
+                                <td>Especifica la posición de la imagen en porcentaje. El primer valor corresponde a la dirección horizontal y el segundo a la vertical. Si solo se especifica un valor, el otro es 50 %. El valor predeterminado es 0 %.</td>
+                            </tr>
+                            <tr>
+                                <td>xpos ypos</td>
+                                <td>Especifica la posición de la imagen en unidades de longitud. El primer valor corresponde a la dirección horizontal y el segundo a la vertical. Si solo se especifica un valor, el otro valor es el 50%.</td>
+                            </tr>
+                            <tr>
+                                <td>inicial</td>
+                                <td>Establece la propiedad a su valor inicial.</td>
+                            </tr>
+                            <tr>
+                                <td>heredar</td>
+                                <td>Hereda la propiedad del elemento padre.</td>
+                            </tr>
+                        </table>
+                    </p>
+                </p>
+                <p>
+                    <h3>Ejemplo 1</h3>
+                </p>
+                <p>
+                    <h3>Ejemplo 2</h3>
+                </p>
+                <p>
+                    <h3>Ejemplo 3</h3>
+                </p>
+
+            </article>
+            <article>
+                <h2>Propiedad opacity</h2>
+                <p>La propiedad de opacidad de CSS controla la transparencia de un elemento. Determina qué parte del contenido oculto es visible. Esta propiedad se puede usar en diversos elementos, ya sean texto, imágenes o fondos.</p>
+                <p>
+                    <h3>Valores de la propiedad</h3>
+                    <table>
+                        <tr>
+                            <td>Valor</td>
+                            <td>Descripción</td>
+                        </tr>
+                        <tr>
+                            <td>número/td>
+                            <td>Especifica el nivel de opacidad de los elementos utilizando valores numéricos entre 0 (totalmente transparente) y 1 (visible).</td>
+                        </tr>
+                        <tr>
+                            <td>porcentaje</td>
+                            <td>Especifica el nivel de opacidad de los elementos utilizando valores porcentuales entre 0% (totalmente transparente) y 100% (visible).</td>
+                        </tr>
+                        <tr>
+                            <td>inicial</td>
+                            <td>Establece la propiedad a su valor predeterminado.</td>
+                        </tr>
+                        <tr>
+                            <td>heredar</td>
+                            <td>Hereda la propiedad del elemento padre.</td>
+                        </tr>
+                    </table>
+                </p>
+                <p>
+                    <h3>Ejemplo 1</h3>
+                </p>
+                <p>
+                    <h3>Ejemplo 2</h3>
+                </p>
+                <p>
+                    <h3>Ejemplo 3</h3>
+                </p>
+            </article>
+        </section>
+
+        <aside>
+            <img src="imagenes/image.png" alt="">
+        </aside>
+    </main>
+    <footer>
+        <table>
+            <tr>
+                <td>Creado Por:</td>
+                <td>William Eduardo Pereira Rosales</td>
+                <td>Carnet: </td>
+                <td>2018-064736</td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

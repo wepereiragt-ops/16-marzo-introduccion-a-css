@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/estilo.css">
+        <title>Introducción a CSS</title>
+    </head>
+    <body>
+        <div class="contenedor">
+            <header>
+                <h1>Estructura de CSS</h1>
+            </header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="estructura-css.html">Estructura</a></li>
+                    <li><a href="colores-css.html">Colores</a></li>
+                    <li><a href="bordes-css">Bordes</a></li>
+                    <li><a href="sombras-css">Sombras</a></li>
+                    <li><a href="fondos-y-opacidad">Fondos y Opacidad</a></li>
+                </ul>
+            </nav>
+            <main>
+                <section>
+                    <h2>¿Qué es CSS?</h2>
+                    <p>Cascading Style Sheets (Hojas de Estilo en Cascada), es un
+                        lenguaje de diseño gráfico utilizado para definir la
+                        presentación, estilo y maquetación de documentos
+                        estructurados con HTML. Permite separar el contenido
+                        (estructura) del diseño (colores, fuentes, bordes) para
+                        mejorar la experiencia de usuario y facilitar el
+                        mantenimiento del sitio web.</p>
+                </section>
+                <section>
+                    <h2>Formas de aplicar CSS</h2>
+                    <article>
+                        <h3>En línea</h3>
+                        <p>Esta forma de utilizar CSS es la más básica y muy
+                            conocida, básicamente consiste en indicar los estilos de
+                            un elemento HTML dentro de su etiqueta de apertura,
+                            mediante un atributo HTML.</p>
+                        <p>El atributo STYLE es la mejor opción para colocar
+                            estilos, dentro de su valor irán las propiedades y sus
+                            respectivos valores CSS.</p>
+                        <p>
+                            <img src="imagenes/aplicar-css-en-linea.png" alt>
+                        </p>
+                        <p>De esta manera se aplica un estilo determinado solo al
+                            elemento de la etiqueta, en este caso color de letra
+                            para el párrafo será rojo.</p>
+                    </article>
+                    <article>
+                        <h3>Interna</h3>
+                        <p>Otra manera fantástica de usar CSS en documento HTML es
+                            incrustando el código CSS dentro de ella, de tal manera
+                            que los estilos que deseamos aplicar afectarán no solo a
+                            un elemento como en el caso anterior, sino serán
+                            aplicados a toda la página.</p>
+                        <p>Si en el caso anterior STYLE funcionaba como un atributo,
+                            ahora funcionará como una etiqueta HTML, con su
+                            respectiva etiqueta de apertura y cierre, de la
+                            siguiente manera:</p>
+                        <p>
+                            <img src="imagenes/aplicar-css-interno.png" alt>
+                        </p>
+                        <p>Indicaciones:
+                            <ul>
+                                <li>La etiqueta &lt;style&gt; contiene el código CSS
+                                    que desea aplicar al documento HTML.</li>
+                                <li> &lt;style&gt; Será incrustado dentro de la
+                                    etiqueta &lt;head&gt; del documento para que
+                                    funcione correctamente.</li>
+                            </ul>
+                        </p>
+                    </article>
+                    <article>
+                        <h3>Externa</h3>
+                        <p>Esta es sin duda la forma más recomendable de aplicar
+                            estilos a documentos HTML, consiste en crear un
+                            documento CSS muy aparte y guardarlo con la extensión.
+                            CSS, por ejemplo: midocumento.css</p>
+                        <p>
+                            <ul>
+                                <li>En el documento CSS se encuentren todos los
+                                    códigos CSS que determinarán el estilo de todos
+                                    los elementos HTML apuntados.</li>
+                                <li>Desde un documento HTML llamaremos al documento
+                                    CSS para que se haga presente y aplique los
+                                    estilos que hemos escrito en dicho documento
+                                    CSS.</li>
+                                <li>Para realizar la invocación, emplearemos la
+                                    etiqueta &lt;link&gt; dentro de la etiqueta
+                                    &lt;head&gt; del documento HTML y mediante el
+                                    atributo rel y href invocamos al documento CSS
+                                    mediante su nombre. Veamos la sintaxis:</li>
+                            </ul>
+                            <img src="imagenes/aplicar-css-externa.png" alt>
+                        </p>
+                        <p>El atributo REL define la relación entre el documento
+                            HTML y el documento CSS invocado, el valor StyleSheet
+                            indica que es un estilo preferido, mientras que
+                            rel="Alternate Stylesheet" define un estilo alterno.</p>
+                        <p>El atributo href es la que invoca al documento CSS, si
+                            está guardada en la misma carpeta que el documento HTML
+                            entonces basta con colocar el nombre del documento con
+                            su respectiva extensión como en el ejemplo
+                            href="midocumento.css". Si el archivo CSS se encuentra
+                            guardada en otra carpeta, entonces hay que especificar
+                            la dirección URL donde está ubicada.</p>
+                    </article>
+                </section>
+                <section>
+                    <h2>Comentarios en CSS</h2>
+                    <p>Los comentarios son usados para añadir notas explicatorias o
+                        prevenir que el navegador interprete partes de la hoja de
+                        estilos.</p>
+                    <p>Los comentarios se pueden colocar en cualquier espacio en
+                        blanco que se permita en la hoja de estilos.</p>
+                    <p>La sintaxis de comentarios /* */ es usada para comentarios de
+                        una o múltiples líneas. No hay otra forma de especificar
+                        comentarios en hojas de estilos externas. Sin embargo,
+                        cuando se usa el elemento &lt;style&gt;, se puede usar
+                        <!-- --> para ocultar CSS para navegadores antiguos, aunque
+                        no es recomendable. Como en la mayoría de los lenguajes de
+                        programación que usan la sintaxis de comentarios /* */ estos
+                        no pueden ser anidados. En otras palabras, la primera
+                        instancia de */ que siga a una instancia de /* cerrará el
+                        comentario.</p>
+                </section>
+            </main>
+            <aside>
+                <img src="imagenes/image.png" alt>
+                <ul>
+                    <li>¿Qúe es CSS?</li>
+                    <li>Formas de aplicar CSS</li>
+                    <li>Comentarios en CSS</li>
+                </ul>
+            </aside>
+            <footer>
+                <table>
+                    <tr>
+                        <td>Creado Por:</td>
+                        <td>William Eduardo Pereira Rosales</td>
+                        <td>Carnet: </td>
+                        <td>2018-064736</td>
+                    </tr>
+                </table>
+            </footer>
+        </div>
+    </body>
+</html>
